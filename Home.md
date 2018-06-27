@@ -21,5 +21,6 @@ The information included here is free for you to share inside and outside your t
 
 Issues and questions should be logged in the [PMRoK Issue Log](https://github.com/Chingu-cohorts/pmrok/issues). This is important to ensure that issues and questions are addressed in a timely manner and so serve as both an ongoing reference as well as a historical record.
 
-For information about how to open an issue see [Section A4. Managing User Issues & Requests](https://github.com/Chingu-cohorts/pmrok/wiki/Section-A4.-Managing-User-Issues-&-Requests) in this wiki.
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/hujTlRy"><a href="//imgur.com/hujTlRy">#w3develops</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+For information about how to open an issue see [Section A4. Managing User Issues & Requests] in this wiki.
+
+![](https://imgur.com/a/hujTlRy)
