@@ -3,7 +3,7 @@
 
 Welcome to the PMRoK Wiki!
 
-**## Purpose**
+## Purpose
 
 ***
 
