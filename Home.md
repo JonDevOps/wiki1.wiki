@@ -1,7 +1,6 @@
 
 # **The Chingu Project Management Repository of Knowledge**
 
-***
 Welcome to the PMRoK Wiki!
 
 **## Purpose**
