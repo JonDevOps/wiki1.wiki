@@ -17,7 +17,7 @@ The information included here is free for you to share inside and outside your t
   *   **Collaborating with your fellow PM's** to identify areas of our project management practices and processes that need improvement and creating the content needed to fill any gaps.
   *  **Questioning the status quo.** We should drive continuous improvement by reflecting on what we do, finding faster and better ways to manage our projects, and being open to new ways of doing things.
 
-## **Issues & Questions**
+## Issues & Questions
 
 Issues and questions should be logged in the [PMRoK Issue Log](https://github.com/Chingu-cohorts/pmrok/issues). This is important to ensure that issues and questions are addressed in a timely manner and so serve as both an ongoing reference as well as a historical record.
 
