@@ -16,7 +16,7 @@ The information included here is free for you to share inside and outside your t
 
   *  ** Ensuring that the information here is accurate.** You are expected to either open an Issue for any errors or inconsistencies you find or, in the spirit of Agile development, fix it yourself.
   *   **Collaborating with your fellow PM's** to identify areas of our project management practices and processes that need improvement and creating the content needed to fill any gaps.
- ****   **Questioning the status quo. **We should drive continuous improvement by reflecting on what we do, finding faster and better ways to manage our projects, and being open to new ways of doing things.
+  *  **Questioning the status quo.** We should drive continuous improvement by reflecting on what we do, finding faster and better ways to manage our projects, and being open to new ways of doing things.
 
 ## **Issues & Questions**
 
