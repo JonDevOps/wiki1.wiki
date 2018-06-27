@@ -24,3 +24,4 @@ Issues and questions should be logged in the [PMRoK Issue Log](https://github.co
 For information about how to open an issue see [Section A4. Managing User Issues & Requests](https://github.com/Chingu-cohorts/pmrok/wiki/Section-A4.-Managing-User-Issues-&-Requests) in this wiki.
 
 (picture of chingu)
+![](https://pixabay.com/photo-715783/)
